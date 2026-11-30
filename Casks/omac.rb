@@ -1,6 +1,6 @@
 cask "omac" do
-  version "0.9.0-beta28-rc432"
-  sha256 "7b85aa53839a31f44288c734b18e3f5e0301f098706507b7cd3f9c5b50771c7c"
+  version "0.9.0-beta28-rc436"
+  sha256 "6aa06b59ef36bba809829cbb43dfa2267cf52cd89cce8ff0db3e180a2f00241b"
 
   url "https://github.com/rickndanger-ctrl/omac/releases/download/v#{version}/OMAC-#{version}.dmg"
   name "OMAC"
